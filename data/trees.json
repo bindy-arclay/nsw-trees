@@ -1,10 +1,10 @@
 {
- "updated": "2026-10-30",
+ "updated": "2026-12-04",
  "trees": [
   {
    "n": 1,
    "slug": "blackbutt",
-   "ready": false,
+   "ready": true,
    "hero": "art/trees/blackbutt.webp",
    "thumb": "art/trees/blackbutt-thumb.jpg",
    "common": "Blackbutt",
@@ -37,7 +37,7 @@
   {
    "n": 2,
    "slug": "blue-mountains-ash",
-   "ready": false,
+   "ready": true,
    "hero": "art/trees/blue-mountains-ash.webp",
    "thumb": "art/trees/blue-mountains-ash-thumb.jpg",
    "common": "Blue Mountains Ash",
@@ -70,7 +70,7 @@
   {
    "n": 3,
    "slug": "forest-red-gum",
-   "ready": false,
+   "ready": true,
    "hero": "art/trees/forest-red-gum.webp",
    "thumb": "art/trees/forest-red-gum-thumb.jpg",
    "common": "Forest Red Gum",
@@ -136,7 +136,7 @@
   {
    "n": 5,
    "slug": "grey-ironbark",
-   "ready": false,
+   "ready": true,
    "hero": "art/trees/grey-ironbark.webp",
    "thumb": "art/trees/grey-ironbark-thumb.jpg",
    "common": "Grey Ironbark",
@@ -169,7 +169,7 @@
   {
    "n": 6,
    "slug": "messmate-stringybark",
-   "ready": false,
+   "ready": true,
    "hero": "art/trees/messmate-stringybark.webp",
    "thumb": "art/trees/messmate-stringybark-thumb.jpg",
    "common": "Messmate Stringybark",
@@ -202,7 +202,7 @@
   {
    "n": 7,
    "slug": "red-bloodwood",
-   "ready": false,
+   "ready": true,
    "hero": "art/trees/red-bloodwood.webp",
    "thumb": "art/trees/red-bloodwood-thumb.jpg",
    "common": "Red Bloodwood",
@@ -235,7 +235,7 @@
   {
    "n": 8,
    "slug": "red-ironbark",
-   "ready": false,
+   "ready": true,
    "hero": "art/trees/red-ironbark.webp",
    "thumb": "art/trees/red-ironbark-thumb.jpg",
    "common": "Red Ironbark",
@@ -268,7 +268,7 @@
   {
    "n": 9,
    "slug": "ribbon-gum",
-   "ready": false,
+   "ready": true,
    "hero": "art/trees/ribbon-gum.webp",
    "thumb": "art/trees/ribbon-gum-thumb.jpg",
    "common": "Ribbon Gum (Manna Gum)",
@@ -556,7 +556,9 @@
   {
    "n": 18,
    "slug": "yellow-box",
-   "ready": false,
+   "ready": true,
+   "hero": "art/trees/yellow-box.webp",
+   "thumb": "art/trees/yellow-box-thumb.jpg",
    "common": "Yellow Box",
    "scientific": "Eucalyptus melliodora",
    "idAvailable": true,
@@ -587,7 +589,9 @@
   {
    "n": 19,
    "slug": "black-wattle",
-   "ready": false,
+   "ready": true,
+   "hero": "art/trees/black-wattle.webp",
+   "thumb": "art/trees/black-wattle-thumb.jpg",
    "common": "Black Wattle",
    "scientific": "Acacia mearnsii",
    "idAvailable": true,
@@ -618,7 +622,9 @@
   {
    "n": 20,
    "slug": "blueberry-ash",
-   "ready": false,
+   "ready": true,
+   "hero": "art/trees/blueberry-ash.webp",
+   "thumb": "art/trees/blueberry-ash-thumb.jpg",
    "common": "Blueberry Ash",
    "scientific": "Elaeocarpus reticulatus",
    "idAvailable": true,
@@ -649,7 +655,9 @@
   {
    "n": 21,
    "slug": "bottlebrush",
-   "ready": false,
+   "ready": true,
+   "hero": "art/trees/bottlebrush.webp",
+   "thumb": "art/trees/bottlebrush-thumb.jpg",
    "common": "Bottlebrush",
    "scientific": "Callistemon spp. (now mostly Melaleuca spp.)",
    "idAvailable": true,
@@ -687,7 +695,9 @@
   {
    "n": 22,
    "slug": "brush-box",
-   "ready": false,
+   "ready": true,
+   "hero": "art/trees/brush-box.webp",
+   "thumb": "art/trees/brush-box-thumb.jpg",
    "common": "Brush Box",
    "scientific": "Lophostemon confertus",
    "idAvailable": true,
@@ -718,7 +728,9 @@
   {
    "n": 23,
    "slug": "cabbage-tree-palm",
-   "ready": false,
+   "ready": true,
+   "hero": "art/trees/cabbage-tree-palm.webp",
+   "thumb": "art/trees/cabbage-tree-palm-thumb.jpg",
    "common": "Cabbage Tree Palm",
    "scientific": "Livistona australis",
    "idAvailable": true,
@@ -749,7 +761,9 @@
   {
    "n": 24,
    "slug": "coachwood",
-   "ready": false,
+   "ready": true,
+   "hero": "art/trees/coachwood.webp",
+   "thumb": "art/trees/coachwood-thumb.jpg",
    "common": "Coachwood",
    "scientific": "Ceratopetalum apetalum",
    "idAvailable": true,
@@ -813,7 +827,9 @@
   {
    "n": 26,
    "slug": "cootamundra-wattle",
-   "ready": false,
+   "ready": true,
+   "hero": "art/trees/cootamundra-wattle.webp",
+   "thumb": "art/trees/cootamundra-wattle-thumb.jpg",
    "common": "Cootamundra Wattle",
    "scientific": "Acacia baileyana",
    "idAvailable": true,
@@ -844,7 +860,9 @@
   {
    "n": 27,
    "slug": "firewheel-tree",
-   "ready": false,
+   "ready": true,
+   "hero": "art/trees/firewheel-tree.webp",
+   "thumb": "art/trees/firewheel-tree-thumb.jpg",
    "common": "Firewheel Tree",
    "scientific": "Stenocarpus sinuatus",
    "idAvailable": true,
@@ -875,7 +893,9 @@
   {
    "n": 28,
    "slug": "golden-wattle",
-   "ready": false,
+   "ready": true,
+   "hero": "art/trees/golden-wattle.webp",
+   "thumb": "art/trees/golden-wattle-thumb.jpg",
    "common": "Golden Wattle",
    "scientific": "Acacia pycnantha",
    "idAvailable": true,
@@ -906,7 +926,9 @@
   {
    "n": 29,
    "slug": "hoop-pine",
-   "ready": false,
+   "ready": true,
+   "hero": "art/trees/hoop-pine.webp",
+   "thumb": "art/trees/hoop-pine-thumb.jpg",
    "common": "Hoop Pine",
    "scientific": "Araucaria cunninghamii",
    "idAvailable": true,
@@ -937,7 +959,9 @@
   {
    "n": 30,
    "slug": "illawarra-flame-tree",
-   "ready": false,
+   "ready": true,
+   "hero": "art/trees/illawarra-flame-tree.webp",
+   "thumb": "art/trees/illawarra-flame-tree-thumb.jpg",
    "common": "Illawarra Flame Tree",
    "scientific": "Brachychiton acerifolius",
    "idAvailable": true,
@@ -999,7 +1023,9 @@
   {
    "n": 32,
    "slug": "kurrajong",
-   "ready": false,
+   "ready": true,
+   "hero": "art/trees/kurrajong.webp",
+   "thumb": "art/trees/kurrajong-thumb.jpg",
    "common": "Kurrajong",
    "scientific": "Brachychiton populneus",
    "idAvailable": true,
@@ -1030,7 +1056,9 @@
   {
    "n": 33,
    "slug": "lemon-myrtle",
-   "ready": false,
+   "ready": true,
+   "hero": "art/trees/lemon-myrtle.webp",
+   "thumb": "art/trees/lemon-myrtle-thumb.jpg",
    "common": "Lemon Myrtle",
    "scientific": "Backhousia citriodora",
    "idAvailable": true,
@@ -1061,7 +1089,9 @@
   {
    "n": 34,
    "slug": "lilly-pilly",
-   "ready": false,
+   "ready": true,
+   "hero": "art/trees/lilly-pilly.webp",
+   "thumb": "art/trees/lilly-pilly-thumb.jpg",
    "common": "Lilly Pilly (group)",
    "scientific": "Syzygium spp. (e.g. Syzygium smithii)",
    "idAvailable": true,
@@ -1095,7 +1125,9 @@
   {
    "n": 35,
    "slug": "moreton-bay-fig",
-   "ready": false,
+   "ready": true,
+   "hero": "art/trees/moreton-bay-fig.webp",
+   "thumb": "art/trees/moreton-bay-fig-thumb.jpg",
    "common": "Moreton Bay Fig",
    "scientific": "Ficus macrophylla",
    "idAvailable": true,

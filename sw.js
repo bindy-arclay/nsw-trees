@@ -1,5 +1,5 @@
 // Bump VERSION whenever app files change, so phones pick up the new version.
-const VERSION = 'v7';
+const VERSION = 'v8';
 const SHELL = `shell-${VERSION}`;
 const IMAGES = 'images-v1';
 const FILES = [
